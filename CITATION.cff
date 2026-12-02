@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: Please cite the PIN manuscript when using this software or its weights.
+title: 'Real Pairs Are Not Enough: Physically Anchored Supervision for Volumetric
+  CT Super-Resolution'
+type: software
+authors:
+- family-names: Liu
+  given-names: Haoran
+- family-names: Yan
+  given-names: Zipei
+- family-names: Liu
+  given-names: Mingzhe
+- family-names: Li
+  given-names: Jizhou
+- family-names: Zan
+  given-names: Guibin
+version: 1.0.0
+license: AGPL-3.0-only
+url: https://arxiv.org/abs/2611.15514

@@ -1,0 +1,16 @@
+metric,value,unit,objects,expected_objects,support,support_unit,expected_rois,status
+psnr,15.090323315085113,dB,10,10,6627,slices,,complete
+ssim,0.3877599091502896,1,10,10,6627,slices,,complete
+lpips,0.45139768808249137,1,10,10,6627,slices,,complete
+ASSD,0.9946522906070157,HR vox,10,10,40,ROIs,40,complete
+HD95,3.4729282838130136,HR vox,10,10,40,ROIs,40,complete
+SurfaceDice_1p0,0.7045981295308155,fraction,10,10,40,ROIs,40,complete
+HRSurfaceCovered_1p0,0.6136522874163786,fraction,10,10,40,ROIs,40,complete
+precision,0.8574218544460691,fraction,10,10,40,ROIs,40,complete
+hr_unsupported_sr_volume_rate_1p0,1.6013532406529383,%,10,10,40,ROIs,40,complete
+porosity_absolute_error,0.041085303271258325,fraction,10,10,40,ROIs,40,complete
+bv_tv_absolute_error,0.018522133061915275,fraction,3,3,12,ROIs,12,complete
+tb_th_absolute_error,1.4246018173074315,HR vox,2,2,2,ROIs,2,complete
+pore_erasure,10.411026354927857,%,10,10,39,ROIs,40,partial
+ASSD_common_method,0.9946522906070157,HR vox,10,10,40,ROIs,40,complete
+ASSD_common_PIN,0.9946522906070157,HR vox,10,10,40,ROIs,40,complete

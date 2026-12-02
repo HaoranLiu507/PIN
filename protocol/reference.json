@@ -1,0 +1,572 @@
+[
+  {
+    "object": "Bamboo_A_bin1x1_ome_0",
+    "profile": "porous_tubular",
+    "metrics": {
+      "psnr": 14.886707766775007,
+      "ssim": 0.37947502044761733,
+      "lpips": 0.4851486748084426,
+      "ASSD": 1.1051386619146149,
+      "HD95": 4.622340884586899,
+      "SurfaceDice_1p0": 0.7006106704995286,
+      "HRSurfaceCovered_1p0": 0.6059043489553391,
+      "precision": 0.8937733470161883,
+      "hr_unsupported_sr_volume_rate_1p0": 0.009091372348166983,
+      "porosity_absolute_error": 0.049611338862666415,
+      "bv_tv_absolute_error": null,
+      "tb_th_absolute_error": null,
+      "pore_erasure": 0.013676404676366978
+    },
+    "support": {
+      "ASSD": 4,
+      "HD95": 4,
+      "SurfaceDice_1p0": 4,
+      "HRSurfaceCovered_1p0": 4,
+      "precision": 4,
+      "hr_unsupported_sr_volume_rate_1p0": 4,
+      "porosity_absolute_error": 4,
+      "bv_tv_absolute_error": 0,
+      "tb_th_absolute_error": 0,
+      "pore_erasure": 4,
+      "psnr": 480,
+      "ssim": 480,
+      "lpips": 480
+    },
+    "pore_counts": {
+      "filled": 19590,
+      "eligible": 1432394,
+      "contributing_rois": 4
+    },
+    "rois": [
+      {
+        "roi": "roi_01",
+        "ASSD": 0.8669613043338188
+      },
+      {
+        "roi": "roi_02",
+        "ASSD": 1.7716935537781913
+      },
+      {
+        "roi": "roi_03",
+        "ASSD": 0.965880668018551
+      },
+      {
+        "roi": "roi_04",
+        "ASSD": 0.8160191215278981
+      }
+    ]
+  },
+  {
+    "object": "Cardboard_A_bin1x1_ome_0",
+    "profile": "layered_fibrous",
+    "metrics": {
+      "psnr": 12.77680419580721,
+      "ssim": 0.2800476457634432,
+      "lpips": 0.5336989066253106,
+      "ASSD": 0.9457852491143088,
+      "HD95": 3.0811388300841895,
+      "SurfaceDice_1p0": 0.6980336906962521,
+      "HRSurfaceCovered_1p0": 0.587423993881413,
+      "precision": 0.7931334798833325,
+      "hr_unsupported_sr_volume_rate_1p0": 0.02291613353470432,
+      "porosity_absolute_error": 0.030781957838270424,
+      "bv_tv_absolute_error": null,
+      "tb_th_absolute_error": null,
+      "pore_erasure": 0.19985812728009728
+    },
+    "support": {
+      "ASSD": 4,
+      "HD95": 4,
+      "SurfaceDice_1p0": 4,
+      "HRSurfaceCovered_1p0": 4,
+      "precision": 4,
+      "hr_unsupported_sr_volume_rate_1p0": 4,
+      "porosity_absolute_error": 4,
+      "bv_tv_absolute_error": 0,
+      "tb_th_absolute_error": 0,
+      "pore_erasure": 4,
+      "psnr": 480,
+      "ssim": 480,
+      "lpips": 480
+    },
+    "pore_counts": {
+      "filled": 9861,
+      "eligible": 49340,
+      "contributing_rois": 4
+    },
+    "rois": [
+      {
+        "roi": "roi_01",
+        "ASSD": 0.8924590842163335
+      },
+      {
+        "roi": "roi_02",
+        "ASSD": 0.9676066609480924
+      },
+      {
+        "roi": "roi_03",
+        "ASSD": 0.928401995579849
+      },
+      {
+        "roi": "roi_04",
+        "ASSD": 0.994673255712961
+      }
+    ]
+  },
+  {
+    "object": "Cypress_A_bin1x1_ome_0",
+    "profile": "porous_tubular",
+    "metrics": {
+      "psnr": 13.511729236561814,
+      "ssim": 0.4228804506688898,
+      "lpips": 0.4229023301353057,
+      "ASSD": 0.8788710168469319,
+      "HD95": 2.68033733793459,
+      "SurfaceDice_1p0": 0.7197693377730623,
+      "HRSurfaceCovered_1p0": 0.6435972027732512,
+      "precision": 0.8471541470078778,
+      "hr_unsupported_sr_volume_rate_1p0": 0.01668216997917458,
+      "porosity_absolute_error": 0.10855229695638019,
+      "bv_tv_absolute_error": null,
+      "tb_th_absolute_error": null,
+      "pore_erasure": 0.2375950742484607
+    },
+    "support": {
+      "ASSD": 4,
+      "HD95": 4,
+      "SurfaceDice_1p0": 4,
+      "HRSurfaceCovered_1p0": 4,
+      "precision": 4,
+      "hr_unsupported_sr_volume_rate_1p0": 4,
+      "porosity_absolute_error": 4,
+      "bv_tv_absolute_error": 0,
+      "tb_th_absolute_error": 0,
+      "pore_erasure": 4,
+      "psnr": 480,
+      "ssim": 480,
+      "lpips": 480
+    },
+    "pore_counts": {
+      "filled": 6560,
+      "eligible": 27610,
+      "contributing_rois": 4
+    },
+    "rois": [
+      {
+        "roi": "roi_01",
+        "ASSD": 0.8636583208853446
+      },
+      {
+        "roi": "roi_02",
+        "ASSD": 0.8804410578755868
+      },
+      {
+        "roi": "roi_03",
+        "ASSD": 0.8767029026840607
+      },
+      {
+        "roi": "roi_04",
+        "ASSD": 0.8946817859427357
+      }
+    ]
+  },
+  {
+    "object": "Elm_A_bin1x1_ome_0",
+    "profile": "porous_tubular",
+    "metrics": {
+      "psnr": 12.395532903000154,
+      "ssim": 0.2740418078776888,
+      "lpips": 0.4920358783875903,
+      "ASSD": 1.1082052326556273,
+      "HD95": 3.4228829394600355,
+      "SurfaceDice_1p0": 0.6333721141221027,
+      "HRSurfaceCovered_1p0": 0.5238977461813581,
+      "precision": 0.8331906775026836,
+      "hr_unsupported_sr_volume_rate_1p0": 0.020678948572990533,
+      "porosity_absolute_error": 0.025574119002730766,
+      "bv_tv_absolute_error": null,
+      "tb_th_absolute_error": null,
+      "pore_erasure": 0.0897786569748723
+    },
+    "support": {
+      "ASSD": 4,
+      "HD95": 4,
+      "SurfaceDice_1p0": 4,
+      "HRSurfaceCovered_1p0": 4,
+      "precision": 4,
+      "hr_unsupported_sr_volume_rate_1p0": 4,
+      "porosity_absolute_error": 4,
+      "bv_tv_absolute_error": 0,
+      "tb_th_absolute_error": 0,
+      "pore_erasure": 4,
+      "psnr": 480,
+      "ssim": 480,
+      "lpips": 480
+    },
+    "pore_counts": {
+      "filled": 30952,
+      "eligible": 344759,
+      "contributing_rois": 4
+    },
+    "rois": [
+      {
+        "roi": "roi_01",
+        "ASSD": 1.0793866549481541
+      },
+      {
+        "roi": "roi_02",
+        "ASSD": 1.07986915689511
+      },
+      {
+        "roi": "roi_03",
+        "ASSD": 1.0619140318739635
+      },
+      {
+        "roi": "roi_04",
+        "ASSD": 1.2116510869052821
+      }
+    ]
+  },
+  {
+    "object": "Femur_01_80kV_ome",
+    "profile": "bone_trabecular",
+    "metrics": {
+      "psnr": 27.63952762379797,
+      "ssim": 0.9137772268835443,
+      "lpips": 0.06850850977386053,
+      "ASSD": 0.5491689867311101,
+      "HD95": 2.702165836475157,
+      "SurfaceDice_1p0": 0.895036843195878,
+      "HRSurfaceCovered_1p0": 0.8418697708748977,
+      "precision": 0.9177682132469862,
+      "hr_unsupported_sr_volume_rate_1p0": 0.01494395090931147,
+      "porosity_absolute_error": 0.0019479680944372302,
+      "bv_tv_absolute_error": 0.001947968094437218,
+      "tb_th_absolute_error": 2.1720614541456573,
+      "pore_erasure": 0.18157007545352383
+    },
+    "support": {
+      "ASSD": 4,
+      "HD95": 4,
+      "SurfaceDice_1p0": 4,
+      "HRSurfaceCovered_1p0": 4,
+      "precision": 4,
+      "hr_unsupported_sr_volume_rate_1p0": 4,
+      "porosity_absolute_error": 4,
+      "bv_tv_absolute_error": 4,
+      "tb_th_absolute_error": 1,
+      "pore_erasure": 4,
+      "psnr": 867,
+      "ssim": 867,
+      "lpips": 867
+    },
+    "pore_counts": {
+      "filled": 3393,
+      "eligible": 18687,
+      "contributing_rois": 4
+    },
+    "rois": [
+      {
+        "roi": "roi_01",
+        "ASSD": 0.4222561284405482
+      },
+      {
+        "roi": "roi_02",
+        "ASSD": 0.6875091037804519
+      },
+      {
+        "roi": "roi_03",
+        "ASSD": 0.49702754479042743
+      },
+      {
+        "roi": "roi_04",
+        "ASSD": 0.589883169913013
+      }
+    ]
+  },
+  {
+    "object": "Larch_B_bin1x1_ome_0",
+    "profile": "porous_tubular",
+    "metrics": {
+      "psnr": 13.934831386983378,
+      "ssim": 0.3855714662542077,
+      "lpips": 0.34031736155351006,
+      "ASSD": 0.8957769380507241,
+      "HD95": 3.0137602545617916,
+      "SurfaceDice_1p0": 0.7242164220815057,
+      "HRSurfaceCovered_1p0": 0.6238306227158272,
+      "precision": 0.827116661407335,
+      "hr_unsupported_sr_volume_rate_1p0": 0.02994759879416902,
+      "porosity_absolute_error": 0.066219930295591,
+      "bv_tv_absolute_error": null,
+      "tb_th_absolute_error": null,
+      "pore_erasure": 0.05289122608138888
+    },
+    "support": {
+      "ASSD": 4,
+      "HD95": 4,
+      "SurfaceDice_1p0": 4,
+      "HRSurfaceCovered_1p0": 4,
+      "precision": 4,
+      "hr_unsupported_sr_volume_rate_1p0": 4,
+      "porosity_absolute_error": 4,
+      "bv_tv_absolute_error": 0,
+      "tb_th_absolute_error": 0,
+      "pore_erasure": 4,
+      "psnr": 480,
+      "ssim": 480,
+      "lpips": 480
+    },
+    "pore_counts": {
+      "filled": 10078,
+      "eligible": 190542,
+      "contributing_rois": 4
+    },
+    "rois": [
+      {
+        "roi": "roi_01",
+        "ASSD": 0.8962474438700534
+      },
+      {
+        "roi": "roi_02",
+        "ASSD": 0.8263530622984112
+      },
+      {
+        "roi": "roi_03",
+        "ASSD": 0.9662465112416359
+      },
+      {
+        "roi": "roi_04",
+        "ASSD": 0.8942607347927961
+      }
+    ]
+  },
+  {
+    "object": "MDF_A_bin1x1_ome_0",
+    "profile": "porous_fibrous",
+    "metrics": {
+      "psnr": 12.969885907440103,
+      "ssim": 0.3020269119359966,
+      "lpips": 0.5293208020428817,
+      "ASSD": 1.0267696202704348,
+      "HD95": 3.2991159467065665,
+      "SurfaceDice_1p0": 0.6691976587851243,
+      "HRSurfaceCovered_1p0": 0.5612903607437462,
+      "precision": 0.83938473453586,
+      "hr_unsupported_sr_volume_rate_1p0": 0.01621746834088281,
+      "porosity_absolute_error": 0.030862525657371215,
+      "bv_tv_absolute_error": null,
+      "tb_th_absolute_error": null,
+      "pore_erasure": 0.13609581620386174
+    },
+    "support": {
+      "ASSD": 4,
+      "HD95": 4,
+      "SurfaceDice_1p0": 4,
+      "HRSurfaceCovered_1p0": 4,
+      "precision": 4,
+      "hr_unsupported_sr_volume_rate_1p0": 4,
+      "porosity_absolute_error": 4,
+      "bv_tv_absolute_error": 0,
+      "tb_th_absolute_error": 0,
+      "pore_erasure": 4,
+      "psnr": 480,
+      "ssim": 480,
+      "lpips": 480
+    },
+    "pore_counts": {
+      "filled": 36680,
+      "eligible": 269516,
+      "contributing_rois": 4
+    },
+    "rois": [
+      {
+        "roi": "roi_01",
+        "ASSD": 0.8764008999053475
+      },
+      {
+        "roi": "roi_02",
+        "ASSD": 1.1943564814074066
+      },
+      {
+        "roi": "roi_03",
+        "ASSD": 1.0294533491098774
+      },
+      {
+        "roi": "roi_04",
+        "ASSD": 1.0068677506591082
+      }
+    ]
+  },
+  {
+    "object": "Oak_A_bin1x1_ome_0",
+    "profile": "porous_tubular",
+    "metrics": {
+      "psnr": 13.338291213730104,
+      "ssim": 0.34663176423986014,
+      "lpips": 0.4796355838576953,
+      "ASSD": 0.952296879989802,
+      "HD95": 2.9250423981593863,
+      "SurfaceDice_1p0": 0.6912184004184702,
+      "HRSurfaceCovered_1p0": 0.609406711158009,
+      "precision": 0.8537283384450134,
+      "hr_unsupported_sr_volume_rate_1p0": 0.01590094127580371,
+      "porosity_absolute_error": 0.04368446491382741,
+      "bv_tv_absolute_error": null,
+      "tb_th_absolute_error": null,
+      "pore_erasure": 0.02489181792563574
+    },
+    "support": {
+      "ASSD": 4,
+      "HD95": 4,
+      "SurfaceDice_1p0": 4,
+      "HRSurfaceCovered_1p0": 4,
+      "precision": 4,
+      "hr_unsupported_sr_volume_rate_1p0": 4,
+      "porosity_absolute_error": 4,
+      "bv_tv_absolute_error": 0,
+      "tb_th_absolute_error": 0,
+      "pore_erasure": 4,
+      "psnr": 480,
+      "ssim": 480,
+      "lpips": 480
+    },
+    "pore_counts": {
+      "filled": 14398,
+      "eligible": 578423,
+      "contributing_rois": 4
+    },
+    "rois": [
+      {
+        "roi": "roi_01",
+        "ASSD": 0.8401545598837372
+      },
+      {
+        "roi": "roi_02",
+        "ASSD": 0.9678485078947352
+      },
+      {
+        "roi": "roi_03",
+        "ASSD": 0.9146613530279778
+      },
+      {
+        "roi": "roi_04",
+        "ASSD": 1.0865230991527575
+      }
+    ]
+  },
+  {
+    "object": "Ox_bone_A_bin1x1_ome_0",
+    "profile": "bone_compact_porous",
+    "metrics": {
+      "psnr": 12.515729564332434,
+      "ssim": 0.21126272332838214,
+      "lpips": 0.8731980280329784,
+      "ASSD": 1.4137398649540418,
+      "HD95": 3.962047990645819,
+      "SurfaceDice_1p0": 0.5397701791718945,
+      "HRSurfaceCovered_1p0": 0.4004335732130034,
+      "precision": 0.8202121733764633,
+      "hr_unsupported_sr_volume_rate_1p0": 0.003952817349172616,
+      "porosity_absolute_error": 0.021880750302915225,
+      "bv_tv_absolute_error": 0.02188075030291524,
+      "tb_th_absolute_error": null,
+      "pore_erasure": 0.06132755107183331
+    },
+    "support": {
+      "ASSD": 4,
+      "HD95": 4,
+      "SurfaceDice_1p0": 4,
+      "HRSurfaceCovered_1p0": 4,
+      "precision": 4,
+      "hr_unsupported_sr_volume_rate_1p0": 4,
+      "porosity_absolute_error": 4,
+      "bv_tv_absolute_error": 4,
+      "tb_th_absolute_error": 0,
+      "pore_erasure": 4,
+      "psnr": 480,
+      "ssim": 480,
+      "lpips": 480
+    },
+    "pore_counts": {
+      "filled": 47459,
+      "eligible": 773861,
+      "contributing_rois": 4
+    },
+    "rois": [
+      {
+        "roi": "roi_01",
+        "ASSD": 1.1946299314740536
+      },
+      {
+        "roi": "roi_02",
+        "ASSD": 1.411311478050694
+      },
+      {
+        "roi": "roi_03",
+        "ASSD": 1.4282744142619046
+      },
+      {
+        "roi": "roi_04",
+        "ASSD": 1.6207436360295149
+      }
+    ]
+  },
+  {
+    "object": "Vertebrae_D_80kV_ome",
+    "profile": "bone_trabecular",
+    "metrics": {
+      "psnr": 16.93419335242296,
+      "ssim": 0.36188407410326573,
+      "lpips": 0.28921080560733875,
+      "ASSD": 1.0707704555425608,
+      "HD95": 5.0204504195157025,
+      "SurfaceDice_1p0": 0.7747559785643362,
+      "HRSurfaceCovered_1p0": 0.7388685436669405,
+      "precision": 0.9487567720389506,
+      "hr_unsupported_sr_volume_rate_1p0": 0.009803922960917793,
+      "porosity_absolute_error": 0.031737680788393396,
+      "bv_tv_absolute_error": 0.03173768078839337,
+      "tb_th_absolute_error": 0.6771421804692057,
+      "pore_erasure": 0.043417885576745044
+    },
+    "support": {
+      "ASSD": 4,
+      "HD95": 4,
+      "SurfaceDice_1p0": 4,
+      "HRSurfaceCovered_1p0": 4,
+      "precision": 4,
+      "hr_unsupported_sr_volume_rate_1p0": 4,
+      "porosity_absolute_error": 4,
+      "bv_tv_absolute_error": 4,
+      "tb_th_absolute_error": 1,
+      "pore_erasure": 3,
+      "psnr": 1920,
+      "ssim": 1920,
+      "lpips": 1920
+    },
+    "pore_counts": {
+      "filled": 469,
+      "eligible": 10802,
+      "contributing_rois": 3
+    },
+    "rois": [
+      {
+        "roi": "roi_01",
+        "ASSD": 2.180586229585134
+      },
+      {
+        "roi": "roi_02",
+        "ASSD": 0.7314574838632566
+      },
+      {
+        "roi": "roi_03",
+        "ASSD": 0.9435997464736806
+      },
+      {
+        "roi": "roi_04",
+        "ASSD": 0.4274383622481723
+      }
+    ]
+  }
+]

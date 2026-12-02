@@ -1,0 +1,28 @@
+halo:
+  initial_voxels: 32
+  surface_max_voxels: 64
+  thickness_max_voxels: 64
+  max_voxels: 64
+  r99_percentile: 99.0
+  thickness_convergence_bonej_atol_um: 0.0001
+  thickness_convergence_bonej_rtol: 1.0e-06
+surface:
+  epsilon_registration: null
+  tolerance_factors:
+  - 0.5
+  - 1.0
+  - 2.0
+morphology:
+  percentile_low: 0.5
+  percentile_high: 99.5
+  histogram_bins: 4096
+  local_thickness_backend: bonej
+  porespy_method: imj
+  local_diameter_histogram:
+    bin_width_um: 1.0
+    min_um: 0.0
+    max_um: 256.0
+bonej:
+  fiji: null
+  bonej: null
+  timeout_s: 1800

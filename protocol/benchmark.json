@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "paper": "https://arxiv.org/abs/2611.15514",
+  "dataset": "AugustHoeg/VoDaSuRe",
+  "revision": "ca6dad9fc47830e75d01aec1f8a24a565e47091a",
+  "arrays": {
+    "registered_lr": "REG/0",
+    "hr": "HR/0"
+  },
+  "native_order": "ZYX",
+  "length_unit": "native HR voxel",
+  "sr_scale": 4,
+  "image_valid_slice_epsilon": 1e-10,
+  "image_border_shave": 0,
+  "lpips": {
+    "package": "lpips==0.1.4",
+    "version": "0.1",
+    "backbone": "alex",
+    "trunk": "alexnet-owt-7be5be79.pth"
+  },
+  "primary_halo_voxels": 32,
+  "max_halo_voxels": 64,
+  "pore_connectivity": 6,
+  "minimum_contained_pore_size_voxels": 64,
+  "pore_support_cores": [
+    39,
+    40
+  ],
+  "opposite_face_path_loss_count": [
+    39,
+    250
+  ]
+}

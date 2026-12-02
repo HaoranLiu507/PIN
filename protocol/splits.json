@@ -1,0 +1,32 @@
+{
+  "train": [
+    "Bamboo_A_bin1x1_ome_1.zarr",
+    "Cardboard_A_bin1x1_ome_1.zarr",
+    "Cypress_A_bin1x1_ome_1.zarr",
+    "Elm_A_bin1x1_ome_1.zarr",
+    "Femur_15_80kV_ome.zarr",
+    "Femur_21_80kV_ome.zarr",
+    "Larch_B_bin1x1_ome_1.zarr",
+    "MDF_A_bin1x1_ome_1.zarr",
+    "Oak_A_bin1x1_ome_1.zarr",
+    "Ox_bone_A_bin1x1_ome_1.zarr",
+    "Vertebrae_A_80kV_ome.zarr",
+    "Vertebrae_B_80kV_ome.zarr",
+    "Vertebrae_C_80kV_ome.zarr"
+  ],
+  "val": [
+    "Femur_74_80kV_ome.zarr"
+  ],
+  "test": [
+    "Bamboo_A_bin1x1_ome_0.zarr",
+    "Cardboard_A_bin1x1_ome_0.zarr",
+    "Cypress_A_bin1x1_ome_0.zarr",
+    "Elm_A_bin1x1_ome_0.zarr",
+    "Femur_01_80kV_ome.zarr",
+    "Larch_B_bin1x1_ome_0.zarr",
+    "MDF_A_bin1x1_ome_0.zarr",
+    "Oak_A_bin1x1_ome_0.zarr",
+    "Ox_bone_A_bin1x1_ome_0.zarr",
+    "Vertebrae_D_80kV_ome.zarr"
+  ]
+}

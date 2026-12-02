@@ -1,0 +1,204 @@
+seed: 0
+device: cuda
+data:
+  name: vodasure3d
+  root: datasets/VoDaSuRe
+  volume_set: full
+  channels: 1
+  patch_size: 48
+  scale_range:
+  - 4.0
+  - 4.0
+  fixed_scale: 4
+  n_samples: 32768
+  patches_per_volume: 32
+  augment: true
+  num_workers: 4
+  pin_memory: true
+  persistent_workers: true
+  prefetch_factor: 1
+  paired: false
+  foreground_frac: 0.95
+  air_hi: 0.05
+  min_valid_frac: 0.01
+model:
+  name: baseline_inr3d
+  encoder: rdn
+  in_channels: 1
+  out_channels: 1
+  n_feats: 96
+  hidden_list:
+  - 384
+  - 384
+  - 384
+  local_ensemble: true
+  feat_unfold: true
+  cell_decode: true
+  query_chunk: 65536
+  n_blocks: 10
+  n_layers: 4
+  growth: 64
+  n_resblocks: 16
+  res_scale: 0.1
+loss:
+  name: l1
+  lambda_grad: 0
+measurement:
+  enabled: true
+  stage: sr
+  degradation:
+    name: discrete_cnn3d
+    ckpt: assets/d_frozen_vodasure_v1.pt
+    n_feats: 64
+    n_blocks: 16
+    res_scale: 0.1
+    scale: 4
+    checkpoint_segments: 4
+  lambda_synth: 1.0
+  lambda_meas: 1.0
+  freeze_d: true
+  allow_untrained_d: false
+  meas_lr_side: 32
+  query_chunk_size: 131072
+  pair_conditioned_measurement_dual_anchor:
+    enabled: true
+    replay_gain: 1.0
+    eps: 1.0e-08
+    huber_beta_obs: 0.1
+    huber_beta_sf: 1.0
+    w_hr: 0.7
+    w_lr: 0.3
+    safety_coeff: 1.0
+    cap_ratio: 0.05
+    lock_cap_ratio: true
+    gaussian_sigma_lr: 1.0
+    gradient_accumulation: 2
+    h_real_amp_dtype: dense
+    safety_grad_scale: 1
+    h_real_query_chunk: 131072
+    c_HR: 2.364342842
+    c_LR: 0.8824529122
+    calibration_status: LOCKED_V3_LAYER1
+    lr_anchor:
+      enabled: true
+    sampler:
+      foreground_frac: 0.95
+      air_hi: 0.05
+      min_valid_frac: 0.01
+      max_attempts: 64
+    safety:
+      gradient_mode: cotangent
+      z_max: 4.0
+      rho_h: 0.1
+      lock_rho_h: true
+      hreal_gain: 6.230529595015576e-05
+      lock_hreal_gain: true
+    geometry:
+      family: lp_fd
+      kappa: 2.0
+      c_mu: 0.15
+      lock_sigma_refs: true
+      sigma_ref_global: 0.027313055470585823
+      sigma_ref:
+        lp_fd/x/1: 0.02407899498939514
+        lp_fd/x/2: 0.04160907864570618
+        lp_fd/y/1: 0.027589667588472366
+        lp_fd/y/2: 0.048863932490348816
+        lp_fd/z/1: 0.015386998653411865
+        lp_fd/z/2: 0.02703644335269928
+      sigma_floor:
+        lp_fd/x/1: 0.012193804979324341
+        lp_fd/x/2: 0.020985060930252077
+        lp_fd/y/1: 0.013156029582023622
+        lp_fd/y/2: 0.02243545949459076
+        lp_fd/z/1: 0.009187796711921692
+        lp_fd/z/2: 0.0164840966463089
+    copy:
+      band: b3
+      warning_threshold: 0.2792616636
+      hard_threshold: 0.4476819009
+      copy_ref: 1.0
+    energy:
+      kappa: 1.4856691902875903
+      s_b:
+      - 0.004867542535066605
+      - 0.006810438819229603
+      - 0.003426080569624901
+      - 0.0004298407584428787
+      s_ref: 0.004146811552345753
+      lock_s_ref: true
+    sf:
+      enabled: true
+      mode: mean
+      s_sf_ref: 2.478597640991211
+      lock_s_sf_ref: true
+    pair:
+      enabled: true
+    structural:
+      enabled: true
+      checkpoint: assets/structural_diagnostic_v1.pt
+      seed: 2
+      s_sf_ref: 2.478597640991211
+    fixed_val_panel:
+      enabled: true
+      sentinel_path: assets/sentinel_crops.json
+      max_crops: null
+      grad_health_crops: 2
+      integrity_updates:
+      - 0
+      - 20
+      - 100
+      - 500
+train:
+  smoke: false
+  epochs: 60
+  max_epochs: 60
+  max_updates: null
+  validate_every: 1
+  val_every: 1
+  iters_per_epoch: null
+  batch_size: 1
+  ddp: true
+  data_parallel: false
+  lr: 0.0001
+  optimizer: adam
+  optimizer_fused: true
+  scheduler:
+    name: cosine
+    T_max: 60
+  eta_min: 1.0e-06
+  amp: true
+  grad_clip: 1.0
+  log_every: 10
+  ckpt_schedule:
+    from_epoch: 50
+    every: 2
+    always_last: true
+  early_stopping:
+    enabled: false
+  resume: null
+  mem_stats: true
+  phase_timing: true
+  metrics_every_microbatch: true
+eval:
+  border_shave: 0
+  chunk_size: 1048576
+  metrics:
+  - psnr
+  - ssim
+  - lpips
+  - lpc_si
+  - psi
+  save_images: true
+  grid_axis: z
+  grid_axes:
+  - z
+  - y
+  - x
+infer:
+  chunk_size: 1048576
+  scale: 4.0
+experiment:
+  name: pin_full
+  out_dir: runs
+  metrics_dir: runs/pin_full/metrics

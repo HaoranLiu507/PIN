@@ -1,0 +1,7 @@
+-r requirements.txt
+scipy>=1.13
+scikit-image>=0.24
+surface-distance==0.1
+lpips==0.1.4
+torchvision
+PyYAML>=6

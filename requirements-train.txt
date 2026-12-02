@@ -1,0 +1,7 @@
+-r requirements.txt
+PyYAML>=6
+scipy>=1.13
+torchvision
+Pillow
+tqdm
+psutil
