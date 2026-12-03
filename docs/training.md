@@ -4,7 +4,7 @@ The benchmark uses registered LR–HR pairs, synthetic supervision and the two p
 
 ## Prepare the benchmark
 
-Use Linux with CUDA and a PyTorch / torchvision pair built for the same CUDA runtime. Install `python -m pip install -r requirements-train.txt`. Zenodo archive: pending release. Obtain the official VoDaSuRe OME-Zarr stores. When the archive becomes available, extract `pin_training_assets_v1.zip` from the companion Zenodo archive in the repository root. This creates `assets/d_frozen_vodasure_v1.pt`, `assets/structural_diagnostic_v1.pt` and `assets/sentinel_crops.json`. Run from the repository root.
+Use Linux with CUDA and a PyTorch / torchvision pair built for the same CUDA runtime. Install `python -m pip install -r requirements-train.txt`. Obtain the official VoDaSuRe OME-Zarr stores. Download `pin_training_assets_v1.zip` from the [Zenodo archive](https://doi.org/10.5281/zenodo.24755398) and extract it in the repository root. This creates `assets/d_frozen_vodasure_v1.pt`, `assets/structural_diagnostic_v1.pt` and `assets/sentinel_crops.json`. Run from the repository root.
 
 ```bash
 python prepare_split.py --source /path/to/VoDaSuRe/ome --root datasets/VoDaSuRe

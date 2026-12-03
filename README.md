@@ -13,7 +13,7 @@ python -m pip install -r requirements.txt
 python predict.py --input examples/femur_lr.tif --output femur_pin_x4.tif
 ```
 
-The first run automatically downloads `pin_vodasure_x4_v1.pt` (62.0 MB) from Hugging Face and caches it locally. For offline use, download the same file from Hugging Face and pass `--weights /path/to/pin_vodasure_x4_v1.pt`. Both paths verify the SHA-256 checksum before loading. CUDA is selected when available; pass `--device cpu` for CPU inference.
+The first run automatically downloads `pin_vodasure_x4_v1.pt` (62.0 MB) from Hugging Face and caches it locally. For offline use, download the same file from Hugging Face or the [Zenodo archive](https://doi.org/10.5281/zenodo.24755398) and pass `--weights /path/to/pin_vodasure_x4_v1.pt`. Both paths verify the SHA-256 checksum before loading. CUDA is selected when available; pass `--device cpu` for CPU inference.
 
 `examples/femur_lr.tif` is a standalone 16 × 40 × 40 LR crop from the VoDaSuRe `Femur_01` test acquisition (`REG/0`), reconstructed to a 64 × 160 × 160 `float32` OME-TIFF. The preview shows the central axial slice under a shared intensity window; the registered HR panel is for visual comparison only and is not needed for inference. This crop is only for quickstart inference—benchmark scoring in [docs/evaluation.md](docs/evaluation.md) runs on full registered VoDaSuRe volumes. [Crop coordinates and data credit](examples/README.md)
 
@@ -64,10 +64,8 @@ with torch.inference_mode():
 
 ## Training and comparison
 
-- [Train PIN on VoDaSuRe or registered pairs from a new domain](docs/training.md) (full V3.1 reproduction uses `pin_training_assets_v1.zip` after the archive is released)
+- [Train PIN on VoDaSuRe or registered pairs from a new domain](docs/training.md) (full V3.1 reproduction uses `pin_training_assets_v1.zip` from the [Zenodo archive](https://doi.org/10.5281/zenodo.24755398))
 - [Score an SR volume and compare against the paper](docs/evaluation.md) (benchmark definitions and Table 1 reference files are already included in `protocol/`)
 - [Model card and inference weights on Hugging Face](https://huggingface.co/FengShaner/PIN)
-
-Zenodo archive: pending release.
 
 PIN code is licensed under `AGPL-3.0-only`. Author model weights use `CC BY-NC-SA 4.0`. The VoDaSuRe Femur example and preview are provided under `CC BY 4.0`. Third-party components are credited in [NOTICES.md](NOTICES.md). See [CITATION.cff](CITATION.cff) to cite PIN.
