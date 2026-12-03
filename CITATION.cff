@@ -14,6 +14,6 @@ authors:
   given-names: Jizhou
 - family-names: Zan
   given-names: Guibin
-version: 1.0.0
+version: 1.0.1
 license: AGPL-3.0-only
 url: https://arxiv.org/abs/2611.15514
